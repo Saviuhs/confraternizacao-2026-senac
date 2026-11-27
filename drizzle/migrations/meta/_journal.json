@@ -36,6 +36,13 @@
       "when": 1794929962091,
       "tag": "0004_create_attendance_responses",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795784593956,
+      "tag": "0005_tighten_transport_insert_policy",
+      "breakpoints": true
     }
   ]
 }
